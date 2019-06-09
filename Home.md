@@ -1,1 +1,1 @@
-Welcome to the pretty-dropdowns wiki!
+Welcome to the pretty-dropdowns wiki! Email me tips or tutorials and I'll post them here.
