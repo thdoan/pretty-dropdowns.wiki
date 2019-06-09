@@ -1,1 +1,1 @@
-Welcome to the pretty-dropdowns wiki! Email me tips or tutorials (or submit them as issues) and I'll post them here.
+Welcome to the pretty-dropdowns wiki! Submit tips or tutorials (via Issues) and I'll post them here.
